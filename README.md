@@ -16,9 +16,6 @@ This repository serves as a showcase of our community's talent and a **safe sand
 
 High-impact applications, developer tools, and systems built by MUST students.
 
-### 🌾 AgTech & Localization
-*   **[GrowSafe](https://github.com/your-org-name/growsafe)** - An innovative agricultural risk-assessment and localized monitoring platform designed for offline-first resilience in rural communities. *(Winner: Best Year One Concept 2026)*
-
 ### 📱 Mobile & Web Apps
 *   *Add your project here! Open a PR to showcase your web apps, Android utilities, or Jetpack Compose builds.*
 
@@ -36,7 +33,7 @@ High-impact applications, developer tools, and systems built by MUST students.
 
 A directory of our developer community. Add yours to connect and collaborate!
 
-*   *Your Name* - [GitHub](https://github.com/your-username) | [Portfolio](https://yourportfolio.dev) - Focus: *e.g., Distributed Systems, Android Dev, Embedded Systems.*
+*   *Michael Mukiibi* - [GitHub](https://github.com/MichaelMukiibi) | [Portfolio](https://mmk.trygrowsafe.com) - Focus: *e.g., Distributed Systems, Android Dev, Embedded Systems.*
 *   *Your Name* - [GitHub](https://github.com/your-username) | [Portfolio](https://yourportfolio.dev) - Focus: *e.g., Frontend Web, UI/UX Design.*
 
 ---
