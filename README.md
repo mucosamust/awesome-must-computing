@@ -26,7 +26,7 @@ High-impact applications, developer tools, and systems built by MUST students.
 *   *Add your project here! Show off your KiCad PCB designs, Verilog logic circuits, or embedded systems/C codebases.*
 
 ### 📊 Data Science, ML & Simulation
-*    **[DroneLander](https://github.com/MichaelMukiibi/drone-landing-safetly)** - An innovative drone ladning risk-assessment DNN model designed for classify drone landing zones as safe or hazardous. 
+*    **[DroneLander](https://github.com/MichaelMukiibi/drone-landing-safety)** - An innovative drone ladning risk-assessment DNN model designed for classify drone landing zones as safe or hazardous. 
     
 *   *Add your project here! Share your Python data models, JAX/Flax machine learning implementations, or engineering simulation engines.*
 
